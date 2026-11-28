@@ -1,0 +1,6 @@
+{
+  "name": "PulseLive",
+  "description": "A live streaming social media app with PK battles, virtual gifts, real-time chat, wallet management, agency dashboard, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
